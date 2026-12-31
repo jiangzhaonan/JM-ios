@@ -1,0 +1,306 @@
+{
+  "when": "2026-12-31T06:57:16.333Z",
+  "total": 5723,
+  "results": [
+    {
+      "name": "词库载入完整",
+      "ok": true,
+      "detail": "词条数 5723"
+    },
+    {
+      "name": "首页展示完整词量",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "首页词量卡片",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按 iPhone 视口无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从首页进入学习会话",
+      "ok": true,
+      "detail": "a/an"
+    },
+    {
+      "name": "进度条起始为 0/15",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "轻点卡片显示词义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "词性标签保留",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "认识后进入下一词",
+      "ok": true,
+      "detail": "abandon"
+    },
+    {
+      "name": "不认识会加入本组重学",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "撤销后回到上一张卡片并保留释义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "模糊同样会被安排到稍后重学",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "完成整组后出现总结页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "总结页标题",
+      "ok": true,
+      "detail": "这一组完成了"
+    },
+    {
+      "name": "已学 15 个新词",
+      "ok": true,
+      "detail": "new=15"
+    },
+    {
+      "name": "模糊记录写入统计（撤销的评分不计入）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "词条记忆间隔写入",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "错误评分未直接记作掌握",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回到首页后进度环更新",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "今日目标 15/20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "词库页展示 5,723 词",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "英文搜索命中 abandon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "搜索结果显示条数",
+      "ok": true,
+      "detail": "找到 1 个匹配词\n重置筛选"
+    },
+    {
+      "name": "打开单词详情",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "详情含大纲页码",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "收藏状态更新",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "关闭详情回到词库",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "中文释义搜索可用",
+      "ok": true,
+      "detail": "abandon, discard, quit, resign, surrender"
+    },
+    {
+      "name": "收藏筛选生效",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "无结果的组合显示空状态",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "首字母筛选 Z",
+      "ok": true,
+      "detail": "zebra, zero, zigzag, zinc, zone, zoo, zoology"
+    },
+    {
+      "name": "从词库进入单词语料学习",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "单词语料完成提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "学习档案显示连续打卡 1 天",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "已学计数包含单词语料学习",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "每日目标可调整并保存",
+      "ok": true,
+      "detail": "goal=25"
+    },
+    {
+      "name": "自动发音开关可切换",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "导出备份格式正确",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "导出文件名为日期格式",
+      "ok": true,
+      "detail": "shuoying-backup-2026-12-31.json"
+    },
+    {
+      "name": "取消重置保留进度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "确认重置清空进度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重置保留偏好设置",
+      "ok": true,
+      "detail": "goal=25"
+    },
+    {
+      "name": "导入备份恢复学习进度",
+      "ok": true,
+      "detail": "progress=16"
+    },
+    {
+      "name": "导入备份恢复设置",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "iOS 添加主屏幕指引",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "刷新后保留学习进度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "键盘 Space 显示释义、3 评分",
+      "ok": true,
+      "detail": "absorb → abstract"
+    },
+    {
+      "name": "键盘撤销可用",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "右滑可以标记为认识",
+      "ok": true,
+      "detail": "absorb → abstract"
+    },
+    {
+      "name": "Service Worker 已就绪",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Service Worker 缓存已建立",
+      "ok": true,
+      "detail": "缓存 11 项"
+    },
+    {
+      "name": "离线核心资源已缓存",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "断网后仍可完整打开",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "320px 宽度下不横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "430px 宽度下不横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "复杂词条 round 含 5 条释义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "多义词在小屏上仍可滚动查看",
+      "ok": true,
+      "detail": "{\"scrollable\":false,\"topAccessible\":true,\"buttonsVisible\":true,\"areaTop\":57,\"areaBottom\":587}"
+    },
+    {
+      "name": "多义词的评分按钮始终在屏幕内",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "滚动后可看到最后一条释义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "运行期间无 JS 错误",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

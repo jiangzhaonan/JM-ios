@@ -1,0 +1,63 @@
+{
+  "name": "硕英 · 同等学力英语大纲词汇",
+  "short_name": "硕英",
+  "description": "为同等学力申硕英语考试打造的极简大纲词汇复习应用，覆盖第六版大纲附录一全部词汇，支持间隔复习与离线使用。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F1E7",
+  "theme_color": "#F5F1E7",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "开始今日复习",
+      "short_name": "开始复习",
+      "description": "打开今天的学习队列",
+      "url": "./?action=review",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "查大纲词库",
+      "short_name": "查词库",
+      "description": "搜索大纲中的全部单词与释义",
+      "url": "./?action=library",
+      "icons": [
+        {
+          "src": "assets/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

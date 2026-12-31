@@ -1,0 +1,60 @@
+{
+  "when": "2026-12-31T07:01:56.234060+00:00",
+  "checks": [
+    {
+      "name": "project.pbxproj parses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one iPhone application target",
+      "ok": true,
+      "detail": "['Shuoying']"
+    },
+    {
+      "name": "all non-product file references exist under ios/Shuoying",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "Debug/Release target settings present",
+      "ok": true,
+      "detail": "[{'config': 'Debug', 'GENERATE_INFOPLIST_FILE': 'YES', 'IPHONEOS_DEPLOYMENT_TARGET': '15.0', 'TARGETED_DEVICE_FAMILY': '1', 'PRODUCT_BUNDLE_IDENTIFIER': 'com.shuoying.vocab'}, {'config': 'Release', 'GENERATE_INFOPLIST_FILE': 'YES', 'IPHONEOS_DEPLOYMENT_TARGET': '15.0', 'TARGETED_DEVICE_FAMILY': '1', 'PRODUCT_BUNDLE_IDENTIFIER': 'com.shuoying.vocab'}]"
+    },
+    {
+      "name": "Chinese display name is UTF-8 in project",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "shared scheme XML is valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workflow YAML valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workflow builds and uploads IPA",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Swift sources parse without syntax errors",
+      "ok": true,
+      "detail": "['ShuoyingApp.swift', 'WebAssetSchemeHandler.swift', 'WebView.swift']"
+    },
+    {
+      "name": "AppIcon catalog and all icon dimensions valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all bundled web assets match the PWA source",
+      "ok": true,
+      "detail": "13/13 files"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "when": "2026-12-31T06:59:13.900Z",
+  "results": [
+    {
+      "name": "原生模式隐藏安装到主屏幕提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "原生模式不注册 Service Worker",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "原生模式首页词量正确",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "进入卡片 a/an",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "进入卡片 abandon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "每次评分都向原生发送状态快照",
+      "ok": true,
+      "detail": "收到 2 次"
+    },
+    {
+      "name": "原生快照包含两个已学词",
+      "ok": true,
+      "detail": "progress=2"
+    },
+    {
+      "name": "原生快照保存下一次复习时间",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "全新 WebView 本地存储为空",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仅凭原生快照恢复今日进度",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "仅凭原生快照恢复已学统计",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "原生恢复后仍隐藏安装提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复后队列从第三词继续",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复后新评分继续写回原生存储",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "原生桥接模拟期间无 JS 错误",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

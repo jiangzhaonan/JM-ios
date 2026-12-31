@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#F5F1E7" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="硕英：为同等学力申硕英语考试打造的极简大纲词汇复习应用。覆盖第六版大纲附录一全部词汇，支持间隔复习、离线使用与主屏幕安装。" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="硕英" />
+    <title>硕英 · 同等学力英语大纲词汇</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M3.5 10.7 12 3.8l8.5 6.9v8.8a1 1 0 0 1-1 1h-5v-6.2h-5v6.2h-5a1 1 0 0 1-1-1z" />
+      </symbol>
+      <symbol id="i-book" viewBox="0 0 24 24">
+        <path d="M12 6.2C10.2 4.6 7.5 4 4 4.3v14.2c3.5-.3 6.2.3 8 1.9 1.8-1.6 4.5-2.2 8-1.9V4.3c-3.5-.3-6.2.3-8 1.9Z" />
+        <path d="M12 6.2v14.2" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4.2 20.2c.8-3.6 3.7-5.7 7.8-5.7s7 2.1 7.8 5.7" />
+      </symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24">
+        <path d="M13.2 2.8c.6 3-1.7 4.5-2.8 6.7-1 2-.6 3.8.3 4.8.1-1.8 1.2-3.2 2.7-4.3 2.1 1.8 3.9 4 3.9 6.6A5.3 5.3 0 0 1 12 22a5.3 5.3 0 0 1-5.3-5.4c0-4.7 4.4-6.5 4.6-9.5.7.6 1.3 1.3 1.8 2.1.7-2.2.7-4.3.1-6.4Z" />
+      </symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24">
+        <path d="M5 12h14M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7" />
+      </symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24">
+        <path d="m15 5-7 7 7 7" />
+      </symbol>
+      <symbol id="i-speaker" viewBox="0 0 24 24">
+        <path d="M4 9.5v5h3.4L12 18.6V5.4L7.4 9.5H4Z" />
+        <path d="M15.3 8.7a4.7 4.7 0 0 1 0 6.6M17.8 6.1a8.3 8.3 0 0 1 0 11.8" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 3.3 2.8 5.7 6.3.9-4.5 4.4 1 6.3-5.6-3-5.6 3 1-6.3L3 9.9l6.2-.9z" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18" />
+      </symbol>
+      <symbol id="i-undo" viewBox="0 0 24 24">
+        <path d="M9 7 4 12l5 5" />
+        <path d="M4 12h9.2a5.8 5.8 0 0 1 0 11.6" transform="translate(0 -3.3)" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.4 4.4L19 6.8" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8" />
+        <path d="m16 16 4.4 4.4" />
+      </symbol>
+      <symbol id="i-shuffle" viewBox="0 0 24 24">
+        <path d="M4 7h3.2c4.3 0 5.3 10 9.6 10H20M17 14l3 3-3 3" />
+        <path d="M4 17h3.2c1.3 0 2.3-.9 3.3-2.1M13.5 9.1c1-1.2 2-2.1 3.3-2.1H20M17 4l3 3-3 3" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 3.5v11.2M7.6 10.5 12 14.9l4.4-4.4M4.5 19.8h15" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 15V3.8M7.6 8.2 12 3.8l4.4 4.4M4.5 19.8h15" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4.5 7h15M9.2 7V4.4h5.6V7M6.8 7l.8 12.6h8.8L17.2 7M10 10.6v5.8M14 10.6v5.8" />
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h8M16 7h4M4 17h3M11 17h9" />
+        <circle cx="14" cy="7" r="2.2" />
+        <circle cx="9" cy="17" r="2.2" />
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 10.5v6M12 7.3v.2" />
+      </symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24">
+        <path d="M20 4.5c-8.8-.6-14.2 3.5-14.2 9.4 0 3.2 2.2 5.6 5.2 5.6 6 0 9.6-6.5 9-15Z" />
+        <path d="M4.3 20.2c2.8-5.3 6.8-8.7 12-11.2" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 7.2v5.2l3.3 2" />
+      </symbol>
+      <symbol id="i-target" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" />
+        <circle cx="12" cy="12" r="4.5" />
+        <circle cx="12" cy="12" r=".8" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <path d="M12 15.5V3.8M7.8 8 12 3.8 16.2 8M6.4 11.2H4.5v9h15v-9h-1.9" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 5v14M5 12h14" />
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24">
+        <path d="M5 12h14" />
+      </symbol>
+      <symbol id="i-rotate" viewBox="0 0 24 24">
+        <path d="M20 7v5h-5" />
+        <path d="M19.2 12a7.4 7.4 0 1 0-2.2 5.2" />
+      </symbol>
+      <symbol id="i-more" viewBox="0 0 24 24">
+        <circle cx="5" cy="12" r="1.3" />
+        <circle cx="12" cy="12" r="1.3" />
+        <circle cx="19" cy="12" r="1.3" />
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2.6 12S6 5.9 12 5.9 21.4 12 21.4 12 18 18.1 12 18.1 2.6 12 2.6 12Z" />
+        <circle cx="12" cy="12" r="3.1" />
+      </symbol>
+    </svg>
+
+    <div id="app" class="app-shell">
+      <div id="loading" class="loading-screen" role="status" aria-live="polite">
+        <div class="loading-mark">硕</div>
+        <p class="loading-title">正在打开你的词笺</p>
+        <p class="loading-sub">大纲词汇正在就位…</p>
+        <div class="loading-bar"><i></i></div>
+      </div>
+
+      <div id="mainApp" hidden>
+        <main id="view" class="view" tabindex="-1"></main>
+
+        <nav class="tabbar" aria-label="主导航">
+          <button class="tab is-active" type="button" data-tab="home" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>
+            <span>今日</span>
+          </button>
+          <button class="tab" type="button" data-tab="library">
+            <svg class="icon" aria-hidden="true"><use href="#i-book"></use></svg>
+            <span>词库</span>
+          </button>
+          <button class="tab" type="button" data-tab="me">
+            <svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>
+            <span>我的</span>
+          </button>
+        </nav>
+      </div>
+
+      <section id="study" class="study" aria-label="单词复习" hidden></section>
+    </div>
+
+    <div id="overlayRoot"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <input id="importFile" type="file" accept="application/json,.json" hidden />
+
+    <noscript>
+      <div class="noscript">请在 Safari 设置中启用 JavaScript 后重新打开硕英。</div>
+    </noscript>
+  </body>
+</html>
